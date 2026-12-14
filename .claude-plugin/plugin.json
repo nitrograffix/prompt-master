@@ -1,0 +1,6 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "Improves your rough prompt before you send it: asks up to 3 quick questions, then rewrites it as Role / Task / Context / Format / Quality check. Never sends anything on its own.",
+  "types": "./types/index.d.ts"
+}

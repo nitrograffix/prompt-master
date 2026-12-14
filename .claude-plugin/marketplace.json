@@ -1,0 +1,6 @@
+{
+  "name": "prompt-master",
+  "owner": { "name": "nitrograffix" },
+  "description": "Prompt Master: improves your rough prompt before you send it.",
+  "plugins": [{ "name": "prompt-master", "source": "./" }]
+}
